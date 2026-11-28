@@ -1,0 +1,56 @@
+@import url("https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+
+* {
+  font-family: "Libre Baskerville", "Gill Sans", sans-serif;
+}
+
+body {
+  background-color: #182333;
+  margin: 0;
+  color: #d5dfec;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 120px;
+  width: 100%;
+  position: sticky;
+  top: 0;
+  background: rgba(24, 35, 51, 0.88);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(12px);
+  z-index: 999;
+  border-bottom: 1px solid rgba(101, 149, 204, 0.15);
+}
+
+.navbar-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 0 2rem;
+  max-width: 1600px;
+}
+
+.navbar-container .navbar-menu {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  list-style: none;
+}
+
+.navbar-container .navbar-menu li a {
+  text-decoration: none;
+  color: #c0ccda;
+  transition: color 0.3s ease;
+}
+
+.navbar-container .navbar-menu li a:hover {
+  color: #79a9e0;
+}
+
+.blue {
+  color: #79a9e0;
+}
