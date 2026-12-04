@@ -67,8 +67,8 @@ body {
   display: flex;
   align-items: left;
   justify-content: left;
-  height: 100px;
-  width: 200px;
+  height: 150px;
+  width: 300px;
 }
 footer {
   padding: 0 10%;
@@ -96,6 +96,22 @@ footer p {
   background: #fff;
   transition: all 0.3s ease-in-out;
 }
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 1300px;
+  padding: 40px 25px;
+}
+.hero-tag {
+  color: #429dff;
+  font-size: 24px;
+  letter-spacing: 4px;
+  margin-bottom: 15px;
+}
+.hero h1 span {
+  color: #398fff;
+}
+
 .hero-decoration {
   position: absolute;
   bottom: -30px;
@@ -129,6 +145,17 @@ footer p {
 .primary-btn {
   background: #258cff;
   color: #06101e;
+}
+.secondary-btn {
+  border: 1px solid #6b9dce;
+  color: #e0edff;
+  background: rgba(5, 13, 25, 0.5);
+}
+.secondary-btn:hover {
+  text-decoration: none;
+  color: #06101e;
+  background: #dfe2e5;
+  border-color: #398fff;
 }
 @media (max-width: 880px) {
   .navbar {
