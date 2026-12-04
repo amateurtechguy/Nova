@@ -96,6 +96,40 @@ footer p {
   background: #fff;
   transition: all 0.3s ease-in-out;
 }
+.hero-decoration {
+  position: absolute;
+  bottom: -30px;
+  left: 0;
+  width: 100%;
+  height: 260px;
+  opacity: 0.3;
+  background-image: url("../Images/");
+  background-position: center bottom;
+  background-repeat: no-repeat;
+  background-size: cover;
+  pointer-events: none;
+}
+.powered {
+  margin-top: 50px;
+  color: #8199b4;
+  font-size: 25px;
+}
+.powered span {
+  color: #429dff;
+  margin-left: 8px;
+}
+.primary-btn,
+.secondary-btn {
+  text-decoration: none;
+  font-size: 32px;
+  padding: 17px 55px;
+  border-radius: 0;
+  transition: 0.3s;
+}
+.primary-btn {
+  background: #258cff;
+  color: #06101e;
+}
 @media (max-width: 880px) {
   .navbar {
     backdrop-filter: none;
