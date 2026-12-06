@@ -247,6 +247,18 @@ body {
   .navbar-container .navbar-menu.active {
     display: flex;
   }
+  .navbar-container .navbar-menu li a.nav-join {
+    margin-left: 0;
+  }
+  .navbar-toggle.active .bar:nth-child(2) {
+    opacity: 0;
+  }
+  .navbar-toggle.active .bar:nth-child(1) {
+    transform: translateY(8px) rotate(45deg);
+  }
+  .navbar-toggle.active .bar:nth-child(3) {
+    transform: translateY(-8px) rotate(-45deg);
+  }
   .navbar-toggle {
     display: block;
     z-index: 999;
@@ -260,16 +272,54 @@ body {
   .navbar-toggle.active .bar:nth-child(3) {
     transform: translateY(-8px) rotate(-45deg);
   }
+  .hero {
+    min-height: 650px;
+  }
+  .hero-description {
+    max-width: 550px;
+  }
 }
 @media (max-width: 480px) {
   .navbar-container {
     padding: 0 1rem;
   }
+  .hero {
+    min-height: 620px;
+    height: auto;
+  }
   .navbar-logo {
     font-size: 1.7rem;
+  }
+  .hero-content {
+    padding: 60px 18px;
   }
   .navbar-container .navbar-menu li a {
     font-size: 1.2rem;
     padding: 3px 15px;
+  }
+  .hero-tag {
+    font-size: 18px;
+  }
+  .hero h1 {
+    font-size: 65px;
+  }
+  .hero h2 {
+    font-size: 30px;
+  }
+  .hero-description {
+    font-size: 21px;
+  }
+  .hero-buttons {
+    flex-direction: column;
+    gap: 15px;
+  }
+  .primary-btn,
+  .secondary-btn {
+    width: 100%;
+    font-size: 27px;
+    padding: 15px;
+  }
+  .powered {
+    margin-top: 35px;
   }
 }
