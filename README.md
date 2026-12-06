@@ -7,8 +7,8 @@ Nova is a platform created to introduce students to the world of programming, te
 
 ## Why was this made?
 
-This was made primarily for a school coding club, to help participants easily sign up and make stuff simpler for Nova participants :)
-Mostly to support our participants and make it a very enjoyable atmosphere for everyone, and most importantly, savor our moments at Nova!
+This was made primarily for a school coding club, to help participants easily sign up and make stuff simpler for Nova participants.
+Mostly to support our participants and make it a very enjoyable atmosphere for everyone, and most importantly, savor our moments at Nova.
 
 ## Credits:
 
