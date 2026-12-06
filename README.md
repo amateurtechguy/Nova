@@ -19,4 +19,4 @@ Mostly to support our participants and make it a very enjoyable atmosphere for e
 
 ## Creator:
 
-Made by the amateur tech guy!
+Made by the amateur tech guy.
