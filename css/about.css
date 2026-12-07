@@ -211,6 +211,32 @@ footer p {
   .navbar-toggle.active .bar:nth-child(3) {
     transform: translateY(-8px) rotate(-45deg);
   }
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    gap: 30px;
+  }
+  .intro h1 {
+    font-size: 42px;
+  }
+  .logo img {
+    width: auto;
+    height: 250px;
+  }
+  .purpose,
+  .what-we-do {
+    flex-direction: column;
+    gap: 25px;
+    padding: 35px 6%;
+  }
+  .purpose-image,
+  .activities-image {
+    width: 100%;
+  }
+  .purpose-text h2,
+  .activities-text h2 {
+    font-size: 38px;
+  }
 }
 @media (max-width: 480px) {
   .navbar-container {
@@ -222,5 +248,19 @@ footer p {
   .navbar-container .navbar-menu li a {
     font-size: 1.2rem;
     padding: 3px 15px;
+  }
+  .purpose,
+  .what-we-do {
+    flex-direction: column;
+    gap: 15px;
+    padding: 25px 6%;
+  }
+  .purpose-image,
+  .activities-image {
+    width: 100%;
+  }
+  .purpose-text h2,
+  .activities-text h2 {
+    font-size: 34px;
   }
 }
