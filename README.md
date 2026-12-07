@@ -10,12 +10,33 @@ Nova is a platform created to introduce students to the world of programming, te
 This was made primarily for a school coding club, to help participants easily sign up and make stuff simpler for Nova participants.
 Mostly to support our participants and make it a very enjoyable atmosphere for everyone, and most importantly, savor our moments at Nova.
 
+# Page introductions:
+
+## >> Home: 
+
+A basic hero with a theme that falls in line with our school's color scheme. Contains a hero, a discover button that redirects you to the About page, and a join button that redirects you to the official invite link to join our club.
+
+<img width="695" height="411" alt="image" src="https://github.com/user-attachments/assets/0552d188-0ba8-4320-91f7-8f4c39f32119" />
+
+## >> About:
+
+This website has an about section that introduces the purpose, and the utility of this club, although it may only introduce the key points of the club, we find it sufficient for a member to understand what they need to.
+
+<img width="935" height="431" alt="image" src="https://github.com/user-attachments/assets/6db8f8f5-cac7-4ddb-a808-31f81735e108" />
+
+## >> Join: 
+
+An official Hack Club link to join our club, only click it if you are part of our school, if not, you will be rejected so save yourself some time.
+
+## >> Members:
+
+
 ## Credits:
 
 - Background: Used AI assistance because the original was too bland.
-- [Mobile compatibility](https://www.classcentral.com/course/youtube-responsive-design-web-design-tutorial-506614?utm_source=chatgpt.com)
+- [Mobile compatibility](https://www.classcentral.com/course/youtube-responsive-design-web-design-tutorial-506614)
 - [About Us](https://youtu.be/Rqo_1TV7wQs?si=7f9YEQEavPep_xC-)
- 
+- [Blue PCB image](https://aiautomationglobal.com/blog/amazon-trainium-chip-lab-nvidia-monopoly-2026) & [Desktop image](https://vagon.io/blog/best-plugins-for-godot)
  ---
 
 ## Creator:
