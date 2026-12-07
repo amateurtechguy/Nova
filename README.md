@@ -14,6 +14,7 @@ Mostly to support our participants and make it a very enjoyable atmosphere for e
 
 - Background: Used AI assistance because the original was too bland.
 - [Mobile compatibility](https://www.classcentral.com/course/youtube-responsive-design-web-design-tutorial-506614?utm_source=chatgpt.com)
+- [About Us](https://youtu.be/Rqo_1TV7wQs?si=7f9YEQEavPep_xC-)
  
  ---
 
