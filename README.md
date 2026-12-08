@@ -33,6 +33,11 @@ An official Hack Club link to join our club, only click it if you are part of ou
 
 ## >> Members:
 
+The website page that showcases our current participants, their roles in Nova, and a brief description on what they contribute to the club.
+(More to be added in the future)
+
+<img width="839" height="338" alt="image" src="https://github.com/user-attachments/assets/37f14d87-43c8-471d-9cfd-560f6c6bc7bf" />
+
 
 ## Credits:
 
