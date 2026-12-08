@@ -24,6 +24,9 @@ body {
   z-index: 999;
   border-bottom: 1px solid rgba(101, 149, 204, 0.15);
 }
+.navbar-container .navbar-menu a.active {
+  color: rgb(27, 86, 152);
+}
 .navbar-container {
   display: flex;
   align-items: center;

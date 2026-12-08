@@ -213,6 +213,9 @@ body {
   mask-image: linear-gradient(to bottom, transparent, black);
   pointer-events: none;
 }
+.navbar-container .navbar-menu a.active {
+  color: rgb(27, 86, 152);
+}
 .hero::after {
   content: "";
   position: absolute;

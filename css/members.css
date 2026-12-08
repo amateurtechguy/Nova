@@ -73,6 +73,9 @@ html {
 .html {
   color: orange;
 }
+.navbar-container .navbar-menu a.active {
+  color: rgb(27, 86, 152);
+}
 .navbar-logo {
   display: flex;
   align-items: left;

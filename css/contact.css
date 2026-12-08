@@ -5,6 +5,13 @@
 
 body {
   background-color: #182333;
+  background:
+    radial-gradient(
+      ellipse at 50% 110%,
+      rgba(0, 91, 190, 0.38),
+      transparent 65%
+    ),
+    linear-gradient(180deg, #080e19 0%, #071629 55%, #061d38 100%);
   margin: 0;
   color: #d5dfec;
 }
@@ -24,7 +31,25 @@ body {
   z-index: 999;
   border-bottom: 1px solid rgba(101, 149, 204, 0.15);
 }
-
+.navbar-container .navbar-menu a.active {
+  color: rgb(27, 86, 152);
+}
+h2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 100px;
+  margin-bottom: 80px;
+}
+.statement {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-left: 30px;
+  font-size: 50px;
+  letter-spacing: 4px;
+  margin-bottom: 40px;
+}
 .navbar-container {
   display: flex;
   align-items: center;
