@@ -155,6 +155,11 @@ footer p {
   .navbar-toggle.active .bar:nth-child(3) {
     transform: translateY(-8px) rotate(-45deg);
   }
+  h2 {
+    font-size: 100px;
+    margin-bottom: 80px;
+    margin-left: 20px;
+  }
 }
 @media (max-width: 480px) {
   .navbar-container {
