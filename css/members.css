@@ -88,6 +88,47 @@ html {
   font-size: 55px;
   margin-bottom: 5px;
 }
+.intro {
+  color: #91a6bf;
+  font-size: 21px;
+  margin-bottom: 80px;
+}
+.timeline {
+  position: relative;
+  padding: 20px 0;
+  overflow: hidden;
+}
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: #31577e;
+  transform: translateX(-50%) scaleY(var(--line, 0));
+  transform-origin: top;
+}
+.timeline-dot {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 14px;
+  height: 14px;
+  background: rgb(27, 86, 152);
+  border-radius: 50%;
+  transform: translateX(-50%);
+}
+.member {
+  width: 44%;
+  position: relative;
+  margin-bottom: 65px;
+  opacity: 0;
+  transform: translateY(35px);
+  transition:
+    opacity 0.7s ease,
+    transform 0.7s ease;
+}
 footer {
   padding: 0 10%;
 }
@@ -98,6 +139,36 @@ footer hr {
 footer p {
   text-align: center;
   font-size: 20px;
+}
+.card {
+  background: rgba(20, 39, 62, 0.85);
+  border: 1px solid rgba(101, 149, 204, 0.2);
+  border-radius: 10px;
+  padding: 25px;
+  text-align: left;
+  transition:
+    border-color 0.3s,
+    background 0.3s;
+}
+.card:hover {
+  background: rgba(27, 53, 82, 0.95);
+  border-color: rgba(27, 86, 152);
+}
+.card h2 {
+  color: #d5dfec;
+  margin: 0 0 8px;
+  font-size: 27px;
+}
+.card h3 {
+  color: rgb(65, 130, 200);
+  margin: 0 0 15px;
+  font-size: 19px;
+}
+.card p {
+  color: #a9b9cc;
+  font-size: 18px;
+  line-height: 1.5;
+  margin: 0;
 }
 .navbar-toggle {
   display: none;
@@ -113,6 +184,30 @@ footer p {
   margin: 5px auto;
   background: #fff;
   transition: all 0.3s ease-in-out;
+}
+.member.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+.member.left {
+  margin-right: auto;
+}
+.member.right {
+  margin-left: auto;
+}
+.member.left::before {
+  right: -14%;
+}
+.member.right::before {
+  left: -14%;
+}
+.member::before {
+  content: "";
+  position: absolute;
+  top: 35px;
+  width: 14%;
+  height: 2px;
+  background: #31577e;
 }
 @media (max-width: 880px) {
   .navbar {
@@ -147,6 +242,32 @@ footer p {
   }
   .navbar-toggle.active .bar:nth-child(3) {
     transform: translateY(-8px) rotate(-45deg);
+  }
+  .members-section {
+    padding: 50px 20px;
+  }
+  .members-section h1 {
+    font-size: 40px;
+  }
+  .timeline-dot {
+    left: 10px;
+  }
+  .timeline::before {
+    left: 10px;
+  }
+  .member,
+  .member-left,
+  .member-right {
+    width: calc(100% - 45px);
+    margin-left: 45px;
+    margin-right: 0;
+  }
+  .member::before,
+  .member.left::before,
+  .member.right::before {
+    left: -35px;
+    right: auto;
+    width: 35px;
   }
 }
 @media (max-width: 480px) {
