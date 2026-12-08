@@ -28,6 +28,9 @@ This website has an about section that introduces the purpose, and the utility o
 
 An official Hack Club link to join our club, only click it if you are part of our school, if not, you will be rejected so save yourself some time.
 
+<img width="701" height="427" alt="image" src="https://github.com/user-attachments/assets/a1486a85-2e2f-410e-a7eb-0dd7f6afee55" />
+
+
 ## >> Members:
 
 
