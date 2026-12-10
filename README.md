@@ -45,7 +45,7 @@ This page is supposed to be a page where you can get in touch with our team, sin
 
 ## Credits:
 
-- Background: Used AI assistance because the original was too bland.
+- Background and debugging: Used AI assistance.
 - [Mobile compatibility](https://www.classcentral.com/course/youtube-responsive-design-web-design-tutorial-506614)
 - [About Us](https://youtu.be/Rqo_1TV7wQs?si=7f9YEQEavPep_xC-)
 - [Blue PCB image](https://aiautomationglobal.com/blog/amazon-trainium-chip-lab-nvidia-monopoly-2026) & [Desktop image](https://vagon.io/blog/best-plugins-for-godot)
