@@ -38,10 +38,17 @@ The website page that showcases our current participants, their roles in Nova, a
 
 <img width="839" height="338" alt="image" src="https://github.com/user-attachments/assets/37f14d87-43c8-471d-9cfd-560f6c6bc7bf" />
 
+## >> Contact:
+
+This page is supposed to be a page where you can get in touch with our team, since Nova is not yet completely organized it may take a while for this page to be up and running. 
+
+## Note: 
+
+When you click the logo it refreshes, that's intentional, keep in mind that we dont have an instagram page up and running yet hence why the href is empty.
 
 ## Credits:
 
-- Background: Used AI assistance because the original was too bland.
+- Background and debugging: Used AI assistance.
 - [Mobile compatibility](https://www.classcentral.com/course/youtube-responsive-design-web-design-tutorial-506614)
 - [About Us](https://youtu.be/Rqo_1TV7wQs?si=7f9YEQEavPep_xC-)
 - [Blue PCB image](https://aiautomationglobal.com/blog/amazon-trainium-chip-lab-nvidia-monopoly-2026) & [Desktop image](https://vagon.io/blog/best-plugins-for-godot)
