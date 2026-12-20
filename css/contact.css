@@ -44,6 +44,12 @@ h2 {
 .statement {
   display: flex;
   justify-content: center;
+  font-size: 40px;
+}
+.email,
+.number {
+  display: flex;
+  justify-content: center;
   align-items: center;
   margin-left: 30px;
   font-size: 50px;
@@ -92,7 +98,7 @@ h2 {
   display: flex;
   align-items: left;
   justify-content: left;
-  height: 150px;
+  height: 200px;
   width: 300px;
 }
 footer {

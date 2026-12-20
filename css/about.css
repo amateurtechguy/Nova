@@ -76,7 +76,7 @@ body {
   display: flex;
   align-items: left;
   justify-content: left;
-  height: 150px;
+  height: 200px;
   width: 300px;
 }
 .intro {
@@ -133,7 +133,8 @@ footer p {
   transition: all 0.3s ease-in-out;
 }
 .purpose,
-.what-we-do {
+.what-we-do,
+.workshops {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -162,13 +163,40 @@ footer p {
 .purpose {
   background: linear-gradient(to left, #071629, #0b2b50);
 }
-
+.workshops {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  padding: 50px 5%;
+  background: linear-gradient(to right, #071629, #0b2b50);
+}
+.workshop-text {
+  width: 100%;
+  text-align: center;
+}
+.workshop-text h2 {
+  font-size: 45px;
+  color: #e5edf8;
+  margin: 0 0 20px;
+}
+.workshops .image {
+  width: 30%;
+}
+.workshops .image img {
+  width: 100%;
+  display: block;
+  border: 1px solid #398fff;
+  border-radius: 10px;
+}
 .purpose-text,
 .activities-text {
   flex: 1;
 }
 .purpose-text h2,
-.activities-text h2 {
+.activities-text h2,
+.workshop-text {
   font-size: 45px;
   color: #e5edf8;
   border-bottom: 2px solid #398fff;
@@ -240,6 +268,9 @@ footer p {
   .activities-text h2 {
     font-size: 38px;
   }
+  .workshops .image {
+    width: 45%;
+  }
 }
 @media (max-width: 480px) {
   .navbar-container {
@@ -265,5 +296,8 @@ footer p {
   .purpose-text h2,
   .activities-text h2 {
     font-size: 34px;
+  }
+  .workshops .image {
+    width: 100%;
   }
 }

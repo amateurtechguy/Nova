@@ -80,7 +80,7 @@ html {
   display: flex;
   align-items: left;
   justify-content: left;
-  height: 150px;
+  height: 200px;
   width: 300px;
 }
 .members-section {
@@ -160,7 +160,7 @@ footer p {
 .card h2 {
   color: #d5dfec;
   margin: 0 0 8px;
-  font-size: 27px;
+  font-size: 25px;
 }
 .card h3 {
   color: rgb(65, 130, 200);
