@@ -187,8 +187,8 @@ footer p {
     padding: 0 1rem;
   }
   .navbar-logo {
-    width: 200px;
-    height: auto;
+    width: auto;
+    height: 150px;
   }
   .navbar-container .navbar-menu li a {
     font-size: 1.2rem;
